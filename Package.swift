@@ -23,6 +23,7 @@ import PackageDescription
 
 let package = Package(
   name: "Promises",
+  platforms: [.watchOS(.v9)],
   products: [
     .library(
       name: "FBLPromises",
